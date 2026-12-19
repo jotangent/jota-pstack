@@ -1,8 +1,8 @@
 {
-  "name": "pstack-claude",
+  "name": "jota-pstack",
   "owner": {
-    "name": "Michael Denyer",
-    "url": "https://github.com/michael-denyer"
+    "name": "Jota",
+    "url": "https://github.com/jotangent"
   },
   "description": "Claude Code port of poteto's pstack. Rigorous agent workflows with Cursor primitives translated to Claude Code equivalents.",
   "plugins": [
